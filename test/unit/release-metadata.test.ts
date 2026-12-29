@@ -18,8 +18,8 @@ describe("release metadata", () => {
   });
 
   it.each([
-    ["README", (data: ReturnType<typeof metadata>) => { data.readme = data.readme.replace("Latest: v0.4.0", "Latest: v0.3.3"); }],
-    ["CHANGELOG", (data: ReturnType<typeof metadata>) => { data.changelog = data.changelog.replace("[0.4.0]", "[0.3.3]"); }],
+    ["README", (data: ReturnType<typeof metadata>) => { data.readme = data.readme.replace(`Latest: v${data.pkg.version}`, "Latest: v0.0.0"); }],
+    ["CHANGELOG", (data: ReturnType<typeof metadata>) => { data.changelog = data.changelog.replace(`[${data.pkg.version}]`, "[0.0.0]"); }],
     ["lockfile", (data: ReturnType<typeof metadata>) => { data.lock.version = "0.3.3"; }],
     [".nvmrc", (data: ReturnType<typeof metadata>) => { data.nvmrc = "26.15.0\n"; }],
     ["README Node floor", (data: ReturnType<typeof metadata>) => { data.readme = data.readme.replaceAll("22.24.0", "22.24"); }],

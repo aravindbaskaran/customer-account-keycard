@@ -2,6 +2,23 @@
 
 All notable changes are documented here. This project follows semantic versioning.
 
+## [0.4.1] - 2026-12-29
+
+### Fixed
+
+- Corrected the README release heading and 0.4.0 verification summary after the
+  already-published 0.4.0 artifact retained the prior release headline.
+- Added a release-metadata gate that rejects stale package, lockfile, README,
+  changelog, Node-engine, and `.nvmrc` versions in CI and before publication.
+
+### Verification
+
+- `npm audit --audit-level=low` passed with no vulnerabilities.
+- `npm run verify` passed on the supported Node 22, 24, and 26 LTS lines with
+  84 offline unit tests.
+- `npm pack --dry-run --json --ignore-scripts` reported 27 files, 82,535
+  compressed bytes, and 294,268 unpacked bytes.
+
 ## [0.4.0] - 2026-12-29
 
 ### Potentially breaking behavior changes
@@ -32,8 +49,6 @@ All notable changes are documented here. This project follows semantic versionin
   Node 22, 24, and 26 with 84 unit tests.
 - The packed 0.4.0 artifact passed fresh CJS, ESM, Playwright fixture, and CLI
   smoke tests.
-- Added a release-metadata gate that rejects stale package, lockfile, README,
-  changelog, Node-engine, and `.nvmrc` versions in CI and before publication.
 - `npm pack --dry-run --json --ignore-scripts` reported 27 files, 82,432
   compressed bytes, and 294,120 unpacked bytes.
 

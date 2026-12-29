@@ -7,18 +7,21 @@
 
 Cached Shopify customer-account sessions and test shoppers for headless tests.
 
-## Latest: v0.4.0
+## Latest: v0.4.1
 
-v0.4.0 updates vulnerable development and transitive dependencies and requires
+v0.4.0 updated vulnerable development and transitive dependencies and requires
 a supported, patched Node LTS release. The package continues to provide the
 bundled offline `local-ranker`, zero runtime dependencies, and deny-first
 credential handling. Node 22.24.0+, 24.24.0+, or 26.15.1+ is required.
+
+v0.4.1 corrects the release metadata shown here and adds an automated check so
+future releases cannot publish a stale README or changelog version.
 
 [Read the full changelog](https://github.com/aravindbaskaran/customer-account-keycard/blob/main/CHANGELOG.md)
 
 ### Release verification status
 
-The 0.4.0 release passed `npm run verify` with 78 offline unit tests, a
+The 0.4.x release passed `npm run verify` with 84 offline unit tests, a
 zero-vulnerability npm audit, CI on Node 22/24/26, and fresh CJS, ESM,
 Playwright fixture, and CLI package smoke tests. The benchmark snapshot below
 measures control selection only. v0.3.2 passed the opt-in live smoke suite
