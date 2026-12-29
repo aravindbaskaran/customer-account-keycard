@@ -2,7 +2,10 @@ import { spawnSync } from "node:child_process";
 import { literalApiKeyPattern } from "./repo-safety-patterns.mjs";
 
 function git(args) {
-  const result = spawnSync("git", args, { encoding: "utf8" });
+  const result = spawnSync("git", args, {
+    encoding: "utf8",
+    maxBuffer: 32 * 1024 * 1024,
+  });
   if (result.status !== 0) throw new Error(result.stderr || `git ${args.join(" ")} failed`);
   return result.stdout;
 }

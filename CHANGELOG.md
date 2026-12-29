@@ -2,6 +2,39 @@
 
 All notable changes are documented here. This project follows semantic versioning.
 
+## [0.4.0] - 2026-12-29
+
+### Potentially breaking behavior changes
+
+- Enforced supported, patched Node LTS releases at install time. The minimum
+  versions are Node 22.24.0, 24.24.0, or 26.15.1; unsupported odd-numbered
+  releases and older vulnerable patch levels are refused.
+
+### Security
+
+- Updated compatible development dependencies, including the MCP SDK,
+  Playwright, Vitest, Vite, and their supporting packages.
+- Updated vulnerable transitive versions of `@hono/node-server`, `cross-spawn`,
+  Hono, and semver.
+- Added a Node 26.15.1 `.nvmrc`, added Node 26 to CI, and made package and
+  release automation use the latest LTS line. Trusted publishing now uses
+  npm 11.21.3.
+- `npm audit` reports no remaining vulnerabilities.
+
+### Fixed
+
+- The repository safety scan now supports reachable histories larger than
+  Node's default child-process output limit.
+
+### Verification
+
+- `npm ci`, `npm audit --audit-level=low`, and `npm run verify` passed on
+  Node 22, 24, and 26 with 78 unit tests.
+- The packed 0.4.0 artifact passed fresh CJS, ESM, Playwright fixture, and CLI
+  smoke tests.
+- `npm pack --dry-run --json --ignore-scripts` reported 27 files, 82,339
+  compressed bytes, and 293,849 unpacked bytes.
+
 ## [0.3.3] - 2026-11-02
 
 ### Security

@@ -35,7 +35,9 @@ For agencies and app developers testing Shopify surfaces behind a customer login
 New customer accounts use a 6-digit code emailed to the shopper. `keycard` reads that code from a test inbox, saves the resulting session encrypted, validates it before reuse, and supplies it to Playwright.
 
 - Zero runtime dependencies. Uses the Playwright already in your project.
-- ~80 KB compressed package. Node 22+.
+- ~80 KB compressed package. Supported Node LTS releases only: 22.24+,
+  24.24+, or 26.15.1+. Contributors use the Node 26.15.1 LTS version pinned
+  in `.nvmrc`.
 - One command to log in, one call to get a logged-in `BrowserContext`, one call to mint a fresh shopper.
 
 ## Install
