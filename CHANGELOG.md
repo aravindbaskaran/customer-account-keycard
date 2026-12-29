@@ -2,6 +2,30 @@
 
 All notable changes are documented here. This project follows semantic versioning.
 
+## [0.3.4] - 2026-12-29
+
+### Security
+
+- Updated compatible development dependencies, including the MCP SDK,
+  Playwright, Vitest, Vite, and their supporting packages.
+- Updated vulnerable transitive versions of `@hono/node-server`, `cross-spawn`,
+  Hono, and semver.
+- `npm audit` reports no remaining vulnerabilities.
+
+### Fixed
+
+- The repository safety scan now supports reachable histories larger than
+  Node's default child-process output limit.
+
+### Verification
+
+- `npm ci`, `npm audit --audit-level=low`, and `npm run verify` passed with
+  78 unit tests.
+- The packed 0.3.4 artifact passed fresh CJS, ESM, Playwright fixture, and CLI
+  smoke tests.
+- `npm pack --dry-run --json --ignore-scripts` reported 27 files, 82,264
+  compressed bytes, and 293,698 unpacked bytes.
+
 ## [0.3.3] - 2026-11-02
 
 ### Security
