@@ -36,7 +36,7 @@ jobs:
 
       # 11.5.1 omitted an optional native package in the v0.1.0 Ubuntu run.
       - name: Pin npm for trusted publishing
-        run: npm install -g npm@11.19.1
+        run: npm install -g npm@11.21.3
 
       - name: Refuse unreplaced placeholders
         run: |

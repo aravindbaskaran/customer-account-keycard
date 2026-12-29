@@ -1,6 +1,6 @@
 {
   "name": "customer-account-keycard",
-  "version": "0.3.4",
+  "version": "0.4.0",
   "description": "Cached Shopify customer-account sessions and test shoppers for headless tests.",
   "keywords": [
     "shopify",
@@ -114,7 +114,7 @@
     "access": "public"
   },
   "engines": {
-    "node": ">=22.12.0"
+    "node": "^22.24.0 || ^24.24.0 || ^26.15.1"
   },
   "overrides": {
     "esbuild": "^0.28.1"
