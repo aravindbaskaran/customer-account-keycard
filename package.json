@@ -65,8 +65,9 @@
     "test:live": "KEYCARD_LIVE=1 vitest run test/live",
     "typecheck": "tsc --noEmit",
     "quality": "node scripts/quality-gate.mjs",
+    "release:metadata": "node scripts/release-metadata.mjs",
     "safety": "node scripts/repo-safety.mjs",
-    "verify": "npm run safety && npm run typecheck && npm run build && npm run test:unit && npm run quality",
+    "verify": "npm run safety && npm run release:metadata && npm run typecheck && npm run build && npm run test:unit && npm run quality",
     "prepublishOnly": "npm run verify"
   },
   "peerDependencies": {

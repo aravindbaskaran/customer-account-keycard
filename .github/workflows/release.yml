@@ -62,6 +62,7 @@ jobs:
           [ "$TAG_SHA" = "$GITHUB_SHA" ] || { echo "::error::workflow ref must be tag $WANT"; exit 1; }
 
       - run: npm ci
+      - run: npm run release:metadata
       - run: npm run typecheck
       - run: npm run build
       - run: npm test

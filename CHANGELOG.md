@@ -29,11 +29,13 @@ All notable changes are documented here. This project follows semantic versionin
 ### Verification
 
 - `npm ci`, `npm audit --audit-level=low`, and `npm run verify` passed on
-  Node 22, 24, and 26 with 78 unit tests.
+  Node 22, 24, and 26 with 84 unit tests.
 - The packed 0.4.0 artifact passed fresh CJS, ESM, Playwright fixture, and CLI
   smoke tests.
-- `npm pack --dry-run --json --ignore-scripts` reported 27 files, 82,339
-  compressed bytes, and 293,849 unpacked bytes.
+- Added a release-metadata gate that rejects stale package, lockfile, README,
+  changelog, Node-engine, and `.nvmrc` versions in CI and before publication.
+- `npm pack --dry-run --json --ignore-scripts` reported 27 files, 82,432
+  compressed bytes, and 294,120 unpacked bytes.
 
 ## [0.3.3] - 2026-11-02
 
